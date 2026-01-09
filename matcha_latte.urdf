@@ -1,0 +1,15 @@
+<?xml version = "1.0">
+<robot name = "matcha_latte"> 
+    <link name = "wheel_left">
+        <visual> 
+            
+        </visual>
+    <link name = "wheel_right"> 
+    <link name = "base"> 
+    <link name = "top">
+    <link name = "pillar_1">
+    <link name = "pillar_2">
+    <link name = "pillar_3">
+    <link name = "pillar_4">
+
+    
