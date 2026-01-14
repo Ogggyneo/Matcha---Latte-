@@ -1,0 +1,15 @@
+Fri Jan  9 18:58:25 2026
+ERROR: Auxiliary framebuffer is not complete, error 0x8cd6
+
+Fri Jan  9 19:17:55 2026
+ERROR: Could not allocate memory
+
+Fri Jan  9 19:18:07 2026
+ERROR: Auxiliary framebuffer is not complete, error 0x8cd6
+
+Fri Jan  9 19:18:58 2026
+ERROR: Auxiliary framebuffer is not complete, error 0x8cd6
+
+Fri Jan  9 19:19:12 2026
+ERROR: Auxiliary framebuffer resolve is not complete, error 0x8cd6
+
